@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Karthik — Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-name">
+    <span>H</span><span>i</span><span>s</span><span>a</span><span>s</span><span>h</span><span>i</span><span>b</span><span>u</span><span>r</span><span>i</span>
+  </div>
+  <div class="loader-bar"></div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">K</a>
+  <ul class="nav-links">
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#hobbies">Life</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Connect</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-layout">
+    <!-- LEFT: text content -->
+    <div class="hero-left">
+      <div class="hero-tag reveal">Software Developer</div>
+      <h1 class="hero-name reveal reveal-delay-1" id="heroName">Karthick</h1>
+      <p class="hero-bio reveal reveal-delay-2">
+        Building thoughtful software at Psiog Digital. A developer by trade, a tinkerer at heart — somewhere between clean code, mountain peaks, and good music.
+      </p>
+      <div class="hero-scroll reveal reveal-delay-3">
+        <span></span>
+        Scroll
+      </div>
+    </div>
+
+    <!-- RIGHT: large photo panel -->
+    <div class="hero-right reveal reveal-delay-2">
+      <div class="hero-photo-frame" id="heroPhotoRing">
+        <img id="heroPhotoImg" src="" alt="Karthik" style="display:none;"/>
+        <div class="hero-photo-placeholder" id="heroPhotoPlaceholder">
+          <i class="fas fa-user"></i>
+          <span>Karthick</span>
+        </div>
+        <div class="hero-photo-corner c1"></div>
+        <div class="hero-photo-corner c2"></div>
+        <div class="hero-photo-corner c3"></div>
+        <div class="hero-photo-corner c4"></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-orb"></div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <span class="section-label reveal">What I work with</span>
+  <div class="section-divider reveal reveal-delay-1"></div>
+  <h2 class="section-title reveal reveal-delay-1">Skills &amp;<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic;">Tools</em></h2>
+
+  <div class="skills-sphere-wrap reveal reveal-delay-2">
+    <div class="skills-sphere" id="skillsSphere">
+
+    <!-- Python -->
+    <div class="skill-logo" style="--glow-color:rgba(55,118,171,0.7)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(55,118,171,0.7)">
+        <svg viewBox="0 0 128 128" width="36" height="36">
+          <path fill="#3776AB" d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z"/>
+          <path fill="#FFD43B" d="M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">Python</span>
+    </div>
+
+    <!-- JavaScript -->
+    <div class="skill-logo" style="--glow-color:rgba(247,223,30,0.8)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(247,223,30,0.8)">
+        <svg viewBox="0 0 128 128" width="36" height="36"><path fill="#F7DF1E" d="M2 1h125v125H2z"/><path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zm-46.885-37.793h-11.726l-.024 30.58c0 6.496.338 12.434-.73 14.193-1.689 3.637-6.438 4.022.678 5.235-.22 4.773-1.009 6.438-4.781 6.094 1.655 2.405 3.781 4.719 6.509 6.095 5.093-1.308 10.451-4.115 13.26-7.768-2.809-4.799-2.857-4.847-4.45-6.439-1.857 2.428-3.688 4.463-7.283 4.463-5.271-.143-5.235-5.439-5.165-9.174z"/></svg>
+      </div>
+      <span class="skill-logo-label">JavaScript</span>
+    </div>
+
+    <!-- C# -->
+    <div class="skill-logo" style="--glow-color:rgba(155,79,150,0.7)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(155,79,150,0.7)">
+        <svg viewBox="0 0 128 128" width="36" height="36">
+          <path fill="#9B4F96" d="M115.4 30.7L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.4 1 3.5l106.8-62c-.6-1.2-1.5-2.1-2.4-2.7z"/>
+          <path fill="#68217A" d="M10.7 95.3c.5.8 1.2 1.5 1.9 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c0-.9-.1-1.9-.6-2.8l-106.6 62z"/>
+          <path fill="#fff" d="M85.3 76.1C81.1 83.5 73.1 88.5 64 88.5c-13.5 0-24.5-11-24.5-24.5s11-24.5 24.5-24.5c9.1 0 17.1 5 21.3 12.5l13-7.5c-6.8-11.9-19.6-20-34.3-20-21.8 0-39.5 17.7-39.5 39.5s17.7 39.5 39.5 39.5c14.6 0 27.4-8 34.2-19.8l-12.9-7.6zM97 66.2l.9-4.3h-4.2v-4.7h5.1L100 51h4.9l-1.2 6.1h3.8l1.2-6.1h4.8l-1.2 6.1h2.4v4.7h-3.3l-.9 4.3h3.3v4.7h-4.2l-1.2 6h-4.9l1.2-6h-3.8l-1.2 6h-4.8l1.2-6h-2.4v-4.7H97zm4.8 0h3.8l.9-4.3h-3.8l-.9 4.3z"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">C#</span>
+    </div>
+
+    <!-- HTML5 -->
+    <div class="skill-logo" style="--glow-color:rgba(227,79,38,0.7)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(227,79,38,0.7)">
+        <svg viewBox="0 0 128 128" width="36" height="36">
+          <path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"/>
+          <path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/>
+          <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/>
+          <path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">HTML/CSS</span>
+    </div>
+
+    <!-- Git -->
+    <div class="skill-logo" style="--glow-color:rgba(240,80,50,0.7)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(240,80,50,0.7)">
+        <svg viewBox="0 0 128 128" width="36" height="36">
+          <path fill="#F34F29" d="M124.742 58.378L69.625 3.264c-3.172-3.174-8.32-3.174-11.497 0L46.685 14.71l14.518 14.518c3.375-1.139 7.243-.375 9.932 2.314 2.703 2.706 3.461 6.607 2.294 9.993l13.992 13.993c3.385-1.167 7.292-.413 9.994 2.295 3.78 3.777 3.78 9.9 0 13.679a9.673 9.673 0 01-13.683 0 9.677 9.677 0 01-2.105-10.521L68.574 47.933l-.002 34.341a9.708 9.708 0 012.559 1.828c3.778 3.777 3.778 9.898 0 13.683-3.779 3.777-9.904 3.777-13.679 0-3.778-3.784-3.778-9.905 0-13.683a9.65 9.65 0 013.167-2.11V47.333a9.581 9.581 0 01-3.167-2.109c-2.862-2.859-3.551-7.06-2.083-10.576L41.056 20.333 3.264 58.123a8.133 8.133 0 000 11.5l55.117 55.114c3.174 3.174 8.32 3.174 11.499 0l54.86-54.858a8.135 8.135 0 00.002-11.501z"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">Git</span>
+    </div>
+
+    <!-- Power BI -->
+    <div class="skill-logo" style="--glow-color:rgba(242,200,17,0.8)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(242,200,17,0.8)">
+        <svg viewBox="0 0 32 32" width="36" height="36">
+          <rect x="2" y="14" width="6" height="16" rx="1" fill="#F2C811"/>
+          <rect x="10" y="8" width="6" height="22" rx="1" fill="#F2C811" opacity="0.8"/>
+          <rect x="18" y="2" width="6" height="28" rx="1" fill="#F2C811" opacity="0.6"/>
+          <rect x="26" y="10" width="4" height="20" rx="1" fill="#F2C811" opacity="0.9"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">Power BI</span>
+    </div>
+
+    <!-- Google Cloud -->
+    <div class="skill-logo" style="--glow-color:rgba(66,133,244,0.7)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(66,133,244,0.7)">
+        <svg viewBox="0 0 128 128" width="36" height="36">
+          <path d="M80.6 40.4l-6.6-6.6-15.5 15.5c-3.8-1.4-8.2-.6-11.2 2.4-4.3 4.3-4.3 11.3 0 15.7 4.3 4.3 11.3 4.3 15.7 0 2.9-2.9 3.8-7.1 2.5-10.8L80.6 40.4z" fill="#4285F4"/>
+          <path d="M104.4 52.4c-3-10.8-9.7-20.3-18.7-26.7l-13.3 13.3 6.6 6.6c7.4 7.4 8 19 1.7 27l9.5 9.5c8.4-8.2 13.2-19.5 14.2-29.7z" fill="#EA4335"/>
+          <path d="M35.5 99.4l9.5-9.5c3.2 2.3 7 3.5 11 3.5 10.5 0 19-8.5 19-19 0-4-.9-7.7-3.5-11L81 53.8c5.7 6.7 8.7 15.1 8.7 23.9C89.7 99.2 73.5 115 54 115c-7.4 0-14.5-2.2-20.1-6.6l1.6-9z" fill="#34A853"/>
+          <path d="M25 89c-5.7-6.7-9-15.3-9-24.3C16 42.8 33.2 26 54 26c7.5 0 14.5 2.5 20.4 7L63.8 43.6C60.1 41.3 56.2 40 52 40c-13.3 0-24 10.7-24 24 0 5.4 1.8 10.4 4.8 14.4L25 89z" fill="#FBBC05"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">Google Cloud</span>
+    </div>
+
+    <!-- Gemini AI -->
+    <div class="skill-logo" style="--glow-color:rgba(66,133,244,0.7)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(66,133,244,0.7)">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none">
+          <defs><linearGradient id="gemGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4285F4"/><stop offset="50%" stop-color="#EA4335"/><stop offset="100%" stop-color="#FBBC05"/></linearGradient></defs>
+          <path d="M12 2C12 7 17 12 22 12C17 12 12 17 12 22C12 17 7 12 2 12C7 12 12 7 12 2Z" fill="url(#gemGrad)"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">Gemini AI</span>
+    </div>
+
+    <!-- TensorFlow -->
+    <div class="skill-logo" style="--glow-color:rgba(255,111,0,0.7)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(255,111,0,0.7)">
+        <svg viewBox="0 0 128 128" width="36" height="36">
+          <path fill="#FF6F00" d="M45.45 27.27v18.18L64 56.36l18.55-10.91V27.27l-18.55 10.91zm0 36.36v18.18L64 92.73l18.55-10.92V63.63L64 74.55zM27 18.18v18.18l18.55 10.91V29.09zM81.55 47.27v18.18L100.09 54.9V36.73zM27 54.54v18.18l18.55 10.91V65.45zM81.55 83.63v18.18l18.54-10.91V72.73z"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">TensorFlow</span>
+    </div>
+
+    <!-- Pandas -->
+    <div class="skill-logo" style="--glow-color:rgba(21,133,186,0.7)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(21,133,186,0.7)">
+        <svg viewBox="0 0 24 24" width="36" height="36">
+          <path d="M9 3h2v5H9zm4 0h2v5h-2z" fill="#150458"/>
+          <path d="M8 8h8v1a4 4 0 01-4 4 4 4 0 01-4-4V8z" fill="#E70488"/>
+          <path d="M9 13h2v8H9zm4 0h2v8h-2z" fill="#150458"/>
+          <rect x="8" y="10.5" width="8" height="1" rx="0.5" fill="#E70488"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">Pandas</span>
+    </div>
+
+    <!-- MongoDB -->
+    <div class="skill-logo" style="--glow-color:rgba(19,170,82,0.7)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(19,170,82,0.7)">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none">
+          <path d="M12 2C8 2 6 6 6 10c0 3 1 5 3 7l1 3h4l1-3c2-2 3-4 3-7 0-4-2-8-6-8z" fill="#439934"/>
+          <path d="M12 2v20" stroke="#fff" stroke-width="1" opacity="0.5"/>
+          <ellipse cx="12" cy="10" rx="3" ry="4" fill="#4DB33D" opacity="0.7"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">MongoDB</span>
+    </div>
+
+    <!-- SQL -->
+    <div class="skill-logo" style="--glow-color:rgba(68,121,161,0.7)">
+      <div class="skill-logo-icon skill-logo-3d" style="--glow-color:rgba(68,121,161,0.7)">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none">
+          <ellipse cx="12" cy="6" rx="8" ry="3" fill="#00546B"/>
+          <path d="M4 6v4c0 1.66 3.58 3 8 3s8-1.34 8-3V6" fill="#00758F"/>
+          <path d="M4 10v4c0 1.66 3.58 3 8 3s8-1.34 8-3v-4" fill="#00546B"/>
+          <path d="M4 14v4c0 1.66 3.58 3 8 3s8-1.34 8-3v-4" fill="#00758F"/>
+        </svg>
+      </div>
+      <span class="skill-logo-label">SQL</span>
+    </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE & PROJECTS — descending: Psiog first, then CODSOFT, then Altruisty -->
+<section id="projects" style="padding-bottom:2rem;">
+  <span class="section-label reveal">Experience</span>
+  <div class="section-divider reveal reveal-delay-1"></div>
+  <h2 class="section-title reveal reveal-delay-1">Where I've<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic;">Worked</em></h2>
+
+  <div class="exp-list">
+    <!-- 1. Psiog (Present — most recent) -->
+    <div class="exp-item reveal reveal-delay-2" id="expCard0">
+      <div class="exp-meta">
+        <div class="exp-period">Present</div>
+        <div class="exp-company">Psiog Digital</div>
+      </div>
+      <div>
+        <div class="exp-role">Software Developer</div>
+        <p class="exp-desc">Building and shipping software solutions, bringing ideas to life through clean code and thoughtful engineering.</p>
+      </div>
+      <div class="exp-cover" id="expCover0">
+        <div class="exp-cover-slide bg-a" id="expCover0a"></div>
+        <div class="exp-cover-slide bg-b" id="expCover0b"></div>
+        <span class="exp-cover-label">Psiog Digital</span>
+      </div>
+    </div>
+
+    <!-- 2. CODSOFT (Aug–Sep 2024) -->
+    <div class="exp-item reveal reveal-delay-3" id="expCard1">
+      <div class="exp-meta">
+        <div class="exp-period">Aug – Sep 2024</div>
+        <div class="exp-company">CODSOFT</div>
+      </div>
+      <div>
+        <div class="exp-role">Python Developer Intern</div>
+        <p class="exp-desc">Designed and deployed Python-based applications including a scientific calculator and a secure password generator. Improved debugging workflows and reduced runtime errors in logic-driven applications.</p>
+      </div>
+      <div class="exp-cover" id="expCover1">
+        <div class="exp-cover-slide bg-a" id="expCover1a"></div>
+        <div class="exp-cover-slide bg-b" id="expCover1b"></div>
+        <span class="exp-cover-label">CODSOFT</span>
+      </div>
+    </div>
+
+    <!-- 3. Altruisty (Jul–Aug 2025) — going back in time -->
+    <div class="exp-item reveal reveal-delay-4" id="expCard2">
+      <div class="exp-meta">
+        <div class="exp-period">Jul – Aug 2025</div>
+        <div class="exp-company">Altruisty</div>
+      </div>
+      <div>
+        <div class="exp-role">Generative AI Intern</div>
+        <p class="exp-desc">Built a conversational mental health support bot using LSTM architectures and Python. Engineered crisis detection, sentiment tracking with data visualizations, and context-aware journaling features.</p>
+      </div>
+      <div class="exp-cover" id="expCover2">
+        <div class="exp-cover-slide bg-a" id="expCover2a"></div>
+        <div class="exp-cover-slide bg-b" id="expCover2b"></div>
+        <span class="exp-cover-label">Altruisty</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section style="padding-top:2rem;">
+  <span class="section-label reveal">Selected Work</span>
+  <div class="section-divider reveal reveal-delay-1"></div>
+  <h2 class="section-title reveal reveal-delay-1">Projects</h2>
+
+  <div class="projects-grid">
+    <div class="project-flashcard reveal reveal-delay-2" onclick="openProject(0)">
+      <div class="project-flashcard-front">
+        <div>
+          <span class="project-num">01</span>
+          <h3 class="project-name">AI-Powered Voice Assistant</h3>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Gemini AI</span>
+            <span class="tag">Speech API</span>
+          </div>
+        </div>
+        <div class="project-click-hint">Tap to expand</div>
+      </div>
+    </div>
+    <div class="project-flashcard reveal reveal-delay-3" onclick="openProject(1)">
+      <div class="project-flashcard-front">
+        <div>
+          <span class="project-num">02</span>
+          <h3 class="project-name">Personal Expense Tracker</h3>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Matplotlib</span>
+          </div>
+        </div>
+        <div class="project-click-hint">Tap to expand</div>
+      </div>
+    </div>
+    <div class="project-flashcard reveal reveal-delay-2" onclick="openProject(2)">
+      <div class="project-flashcard-front">
+        <div>
+          <span class="project-num">03</span>
+          <h3 class="project-name">Mental Health Support Bot</h3>
+          <div class="project-tags">
+            <span class="tag">LSTM</span>
+            <span class="tag">Python</span>
+            <span class="tag">NLP</span>
+          </div>
+        </div>
+        <div class="project-click-hint">Tap to expand</div>
+      </div>
+    </div>
+    <div class="project-flashcard reveal reveal-delay-3" onclick="openProject(3)">
+      <div class="project-flashcard-front">
+        <div>
+          <span class="project-num">04</span>
+          <h3 class="project-name">Secure Patient Behavior Detection</h3>
+          <div class="project-tags">
+            <span class="tag">Computer Vision</span>
+            <span class="tag">Real-Time</span>
+            <span class="tag">Security</span>
+          </div>
+        </div>
+        <div class="project-click-hint">Tap to expand</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT MODAL -->
+<div class="project-modal-overlay" id="projectModal" onclick="closeProject(event)">
+  <div class="project-modal" id="projectModalContent">
+    <button class="modal-close" onclick="closeProjectBtn()">✕</button>
+    <span class="modal-num" id="mNum"></span>
+    <h2 class="modal-title" id="mTitle"></h2>
+    <span class="modal-section-label">About</span>
+    <p class="modal-desc" id="mDesc"></p>
+    <span class="modal-section-label">Stack</span>
+    <div class="modal-tags" id="mTags"></div>
+  </div>
+</div>
+
+<!-- HOBBIES — 6 cards with photo upload + background images -->
+<section id="hobbies">
+  <span class="section-label reveal">Beyond the screen</span>
+  <div class="section-divider reveal reveal-delay-1"></div>
+  <h2 class="section-title reveal reveal-delay-1">Life &amp;<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic;">Hobbies</em></h2>
+  <div class="hobbies-grid">
+
+    <div class="hobby-teaser reveal reveal-delay-1" onclick="openHobby(0)">
+      <div class="hobby-bg-slide bg-a" id="hobby0a"></div>
+      <div class="hobby-bg-slide bg-b" id="hobby0b"></div>
+      <div class="hobby-bg-overlay"></div>
+      <span class="hobby-bg-icon">🏔️</span>
+      <span class="hobby-teaser-label">Adventure</span>
+      <div class="hobby-teaser-title">Where altitude clears everything</div>
+      <div class="hobby-teaser-hook">Some people find peace in silence. I find it at 10,000 feet.</div>
+      <div class="hobby-click-hint">Read more</div>
+    </div>
+
+    <div class="hobby-teaser reveal reveal-delay-2" onclick="openHobby(1)">
+      <div class="hobby-bg-slide bg-a" id="hobby1a"></div>
+      <div class="hobby-bg-slide bg-b" id="hobby1b"></div>
+      <div class="hobby-bg-overlay"></div>
+      <span class="hobby-bg-icon">🎌</span>
+      <span class="hobby-teaser-label">Culture</span>
+      <div class="hobby-teaser-title">Stories that live rent-free</div>
+      <div class="hobby-teaser-hook">Frames, arcs, and worlds that a good story makes real.</div>
+      <div class="hobby-click-hint">Read more</div>
+    </div>
+
+    <div class="hobby-teaser reveal reveal-delay-3" onclick="openHobby(2)">
+      <div class="hobby-bg-slide bg-a" id="hobby2a"></div>
+      <div class="hobby-bg-slide bg-b" id="hobby2b"></div>
+      <div class="hobby-bg-overlay"></div>
+      <span class="hobby-bg-icon">🎵</span>
+      <span class="hobby-teaser-label">Rhythm</span>
+      <div class="hobby-teaser-title">The background score to everything</div>
+      <div class="hobby-teaser-hook">Never without something playing. Music thinks for me when I can't.</div>
+      <div class="hobby-click-hint">Read more</div>
+    </div>
+
+    <div class="hobby-teaser reveal reveal-delay-4" onclick="openHobby(3)">
+      <div class="hobby-bg-slide bg-a" id="hobby3a"></div>
+      <div class="hobby-bg-slide bg-b" id="hobby3b"></div>
+      <div class="hobby-bg-overlay"></div>
+      <span class="hobby-bg-icon">🤝</span>
+      <span class="hobby-teaser-label">People</span>
+      <div class="hobby-teaser-title">Life's better shared</div>
+      <div class="hobby-teaser-hook">Good company over everything. Always.</div>
+      <div class="hobby-click-hint">Read more</div>
+    </div>
+
+    <div class="hobby-teaser reveal reveal-delay-1" onclick="openHobby(4)">
+      <div class="hobby-bg-slide bg-a" id="hobby4a"></div>
+      <div class="hobby-bg-slide bg-b" id="hobby4b"></div>
+      <div class="hobby-bg-overlay"></div>
+      <span class="hobby-bg-icon">✈️</span>
+      <span class="hobby-teaser-label">Wanderlust</span>
+      <div class="hobby-teaser-title">Every map is an invitation</div>
+      <div class="hobby-teaser-hook">New places rewire how you think. The world is the best classroom.</div>
+      <div class="hobby-click-hint">Read more</div>
+    </div>
+
+    <div class="hobby-teaser reveal reveal-delay-2" onclick="openHobby(5)">
+      <div class="hobby-bg-slide bg-a" id="hobby5a"></div>
+      <div class="hobby-bg-slide bg-b" id="hobby5b"></div>
+      <div class="hobby-bg-overlay"></div>
+      <span class="hobby-bg-icon">🎭</span>
+      <span class="hobby-teaser-label">Performance</span>
+      <div class="hobby-teaser-title">Where characters come alive</div>
+      <div class="hobby-teaser-hook">Theatre taught me that every human story deserves to be heard.</div>
+      <div class="hobby-click-hint">Read more</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOBBY MODAL -->
+<div class="hobby-modal-overlay" id="hobbyModal" onclick="closeHobby(event)">
+  <div class="hobby-modal" id="hobbyModalContent">
+    <button class="modal-close" onclick="closeHobbyBtn()">✕</button>
+    <div class="hobby-modal-img-placeholder" id="hImgWrap">
+      <span id="hImgIcon"></span>
+    </div>
+    <div class="hobby-modal-body-wrap">
+      <span class="hobby-modal-icon" id="hIcon"></span>
+      <h2 class="hobby-modal-title" id="hTitle"></h2>
+      <p class="hobby-modal-body" id="hBody"></p>
+    </div>
+  </div>
+</div>
+
+<!-- EDUCATION -->
+<section id="education">
+  <span class="section-label reveal">Academic Journey</span>
+  <div class="section-divider reveal reveal-delay-1"></div>
+  <h2 class="section-title reveal reveal-delay-1">Edu&shy;<em style="font-family:'Cormorant Garamond',serif;font-style:italic;">cation</em></h2>
+
+  <div class="edu-timeline reveal reveal-delay-2">
+
+    <div class="edu-item">
+      <div class="edu-period">Aug 2022 – May 2026</div>
+      <div class="edu-institution">Misrimal Navajee Munoth Jain Engineering College</div>
+      <div class="edu-degree">B.E. — Computer Science &amp; Business Systems</div>
+      <div class="edu-degree">Anna University · Chennai, Tamil Nadu</div>
+      <span class="edu-badge">Final Year · Graduating 2026</span>
+    </div>
+
+    <div class="edu-item">
+      <div class="edu-period">Ongoing</div>
+      <div class="edu-institution">Certifications &amp; Self-Learning</div>
+      <div class="edu-degree">Generative AI · Cloud Computing · Python Development</div>
+      <div class="edu-degree">Hands-on learning through internships, projects &amp; real-world builds</div>
+      <span class="edu-badge">Lifelong Learner</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONNECT -->
+<section id="contact">
+  <span class="section-label reveal">Get in touch</span>
+  <div class="section-divider reveal reveal-delay-1"></div>
+  <h2 class="section-title reveal reveal-delay-1">Let's<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic;">Connect</em></h2>
+  <p class="connect-intro reveal reveal-delay-2">Whether it's a project, a collaboration, or just a hello — my inbox is always open.</p>
+
+  <div class="connect-logos reveal reveal-delay-3">
+
+    <a href="mailto:karthickbalaji654@gmail.com" class="connect-logo connect-logo-3d" style="--glow-color:rgba(234,67,53,0.75)" title="Email">
+      <i class="fas fa-envelope"></i>
+      <span class="connect-logo-tooltip">Email</span>
+    </a>
+
+    <a href="https://linkedin.com/in/your-profile" target="_blank" class="connect-logo connect-logo-3d" style="--glow-color:rgba(0,119,181,0.75)" title="LinkedIn">
+      <i class="fab fa-linkedin-in"></i>
+      <span class="connect-logo-tooltip">LinkedIn</span>
+    </a>
+
+    <a href="https://github.com/your-username" target="_blank" class="connect-logo connect-logo-3d" style="--glow-color:rgba(36,41,47,0.8)" title="GitHub">
+      <i class="fab fa-github"></i>
+      <span class="connect-logo-tooltip">GitHub</span>
+    </a>
+
+    <a href="https://instagram.com/your-handle" target="_blank" class="connect-logo connect-logo-3d" style="--glow-color:rgba(193,53,132,0.75)" title="Instagram">
+      <i class="fab fa-instagram"></i>
+      <span class="connect-logo-tooltip">Instagram</span>
+    </a>
+
+    <a href="https://twitter.com/your-handle" target="_blank" class="connect-logo connect-logo-3d" style="--glow-color:rgba(29,161,242,0.75)" title="Twitter/X">
+      <i class="fab fa-x-twitter"></i>
+      <span class="connect-logo-tooltip">Twitter / X</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-copy">© 2026 Karthik. All rights reserved.</span>
+  <span class="footer-name">Karthik.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
